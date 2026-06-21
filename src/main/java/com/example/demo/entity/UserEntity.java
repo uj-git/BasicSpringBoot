@@ -11,11 +11,16 @@ public class UserEntity {
     @GeneratedValue(strategy = GenerationType.UUID)
     String id;
     String name;
-    Integer number;
+    String number;
     String email;
     String password;
 
     public UserEntity() {}
+
+    public String getId() {return id;}
+    public void setId(String id) {
+        this.id = id;
+    }
 
     public String getName() {
         return name;
@@ -24,10 +29,10 @@ public class UserEntity {
         this.name = name;
     }
 
-    public Integer getNumber() {
+    public String getNumber() {
         return number;
     }
-    public void setNumber(Integer number) {
+    public void setNumber(String number) {
         this.number = number;
     }
 
